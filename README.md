@@ -16,6 +16,7 @@ Middleware Integration Developer specializing in MuleSoft with 2+ years of exper
 
 ## 🌱 Currently Learning
 
+- Python
 - Generative AI
 - Large Language Models (LLMs)
 - System Design
